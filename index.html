@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vibha Sagar | Pure Veg Restaurant</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#fffdf8;
+color:#333;
+}
+
+header{
+position:fixed;
+width:100%;
+top:0;
+left:0;
+background:#2e7d32;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+box-shadow:0 3px 10px rgba(0,0,0,.15);
+}
+
+header h2{
+color:#fff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:500;
+}
+
+nav a:hover{
+color:#ffe082;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+padding:20px;
+}
+
+.hero-content{
+color:white;
+max-width:700px;
+}
+
+.hero h1{
+font-size:3.2rem;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:1.1rem;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 30px;
+background:#ff9800;
+color:white;
+text-decoration:none;
+border-radius:40px;
+font-weight:bold;
+transition:.3s;
+margin:8px;
+}
+
+.btn:hover{
+background:#ff6f00;
+transform:translateY(-3px);
+}
+
+.phone{
+background:#2e7d32;
+}
+
+section{
+padding:80px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:2.2rem;
+margin-bottom:40px;
+color:#2e7d32;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 8px 18px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+color:#2e7d32;
+}
+
+.card p{
+padding:0 15px 20px;
+}
+
+.offer{
+background:#fff3cd;
+border-left:6px solid orange;
+padding:20px;
+margin:15px 0;
+border-radius:10px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+}
+
+.gallery img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.review{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.reviews{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+iframe{
+width:100%;
+height:350px;
+border:0;
+border-radius:10px;
+}
+
+form{
+display:grid;
+gap:15px;
+max-width:700px;
+margin:auto;
+}
+
+input,textarea{
+padding:14px;
+border:1px solid #ccc;
+border-radius:8px;
+font-size:16px;
+}
+
+textarea{
+height:150px;
+resize:none;
+}
+
+button{
+background:#2e7d32;
+color:white;
+border:none;
+padding:15px;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1b5e20;
+}
+
+footer{
+background:#2e7d32;
+color:white;
+padding:25px;
+text-align:center;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 22px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+z-index:999;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:10px;
+}
+
+nav a{
+margin:8px;
+display:inline-block;
+}
+
+.hero h1{
+font-size:2.2rem;
+}
+
+.hero p{
+font-size:1rem;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>🌿 Vibha Sagar</h2>
+
+<nav>
+<a href="#menu">Menu</a>
+<a href="#dishes">Dishes</a>
+<a href="#offers">Offers</a>
+<a href="#gallery">Gallery</a>
+<a href="#reviews">Reviews</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Welcome to Vibha Sagar</h1>
+
+<p>
+A brand-new Pure Veg Restaurant near your college campus serving delicious,
+fresh and affordable meals for students, families, and local residents.
+</p>
+
+<a class="btn" href="https://wa.me/918778355055" target="_blank">
+📲 WhatsApp Enquiry
+</a>
+
+<a class="btn phone" href="tel:8778355055">
+📞 8778355055
+</a>
+
+</div>
+
+</section>
+
+<section id="menu">
+
+<h2 class="section-title">Our Menu</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=800&q=80">
+<h3>South Indian</h3>
+<p>Idli, Dosa, Pongal, Poori, Vada and more.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80">
+<h3>North Indian</h3>
+<p>Paneer Butter Masala, Naan, Fried Rice, Veg Meals.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80">
+<h3>Snacks</h3>
+<p>Sandwiches, Fries, Samosa, Cutlets and Chaats.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80">
+<h3>Desserts</h3>
+<p>Ice Creams, Gulab Jamun, Falooda and Fresh Juices.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="dishes">
+
+<h2 class="section-title">Mouth Watering Dishes</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=800&q=80">
+<h3>Masala Dosa</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=80">
+<h3>Paneer Butter Masala</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=800&q=80">
+<h3>Veg Biryani</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1617093727343-374698b1b08d?auto=format&fit=crop&w=800&q=80">
+<h3>Mini Meals</h3>
+</div>
+
+</div>
+
+</section>
+
+<section id="offers">
+
+<h2 class="section-title">Daily Offers</h2>
+
+<div class="offer">
+🎓 Student Combo Meal - Starting from ₹99
+</div>
+
+<div class="offer">
+🥤 Free Soft Drink with Family Meals
+</div>
+
+<div class="offer">
+☕ Evening Snacks Combo 4 PM - 6 PM
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2 class="section-title">Photo Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=80">
+<img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80">
+<img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=80">
+<img src="https://images.unsplash.com/photo-1515669097368-22e68427d265?auto=format&fit=crop&w=800&q=80">
+
+</div>
+
+</section>
+
+<section id="reviews">
+
+<h2 class="section-title">Customer Reviews</h2>
+
+<div class="reviews">
+
+<div class="review">
+⭐⭐⭐⭐⭐
+<p>"Amazing taste and affordable prices. Perfect place after college."</p>
+<b>- Rahul</b>
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐
+<p>"Fresh vegetarian food with excellent service."</p>
+<b>- Priya</b>
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐
+<p>"Family-friendly atmosphere and delicious South Indian meals."</p>
+<b>- Karthik</b>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Find Us</h2>
+
+<iframe
+src="https://maps.google.com/maps?q=Chennai&t=&z=13&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Phone Number">
+
+<textarea placeholder="Your Message"></textarea>
+
+<button type="submit">Send Enquiry</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<h3>Vibha Sagar</h3>
+
+<p>Fresh • Healthy • Pure Veg</p>
+
+<p>📞 8778355055</p>
+
+<p>© 2026 Vibha Sagar. All Rights Reserved.</p>
+
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/918778355055"
+target="_blank">
+💬 WhatsApp
+</a>
+
+</body>
+</html>
